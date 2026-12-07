@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy · Drift</title>
+    <meta name="description" content="What Drift stores, what it sends, and to whom." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <style>
+      html { background: #1b1526; }
+      body { margin: 0 auto; max-width: 720px; padding: 48px 24px 64px; color: #f3eefb; font: 17px/1.6 system-ui, sans-serif; }
+      h1 { margin: 0 0 6px; font-size: 34px; letter-spacing: -0.02em; }
+      h2 { margin: 36px 0 8px; font-size: 21px; }
+      p, li { color: #c9bfdc; }
+      ul { padding-left: 22px; }
+      li { margin: 6px 0; }
+      strong { color: #f3eefb; }
+      a { color: #c6b4f5; }
+      .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 32px; }
+      .top a { text-decoration: none; font-weight: 700; }
+      .date { margin: 0 0 24px; font-size: 14px; }
+      hr { margin: 56px 0; border: 0; border-top: 1px solid #3a3050; }
+    </style>
+  </head>
+  <body>
+    <div class="top">
+      <a href="./">← Drift</a>
+      <a href="#fr" lang="fr">Français</a>
+    </div>
+
+    <main>
+      <section lang="en">
+        <h1>Privacy</h1>
+        <p class="date">Last updated: December 7, 2026</p>
+        <p>Drift is a free app with no account and no server of its own. Its developer collects nothing: no analytics, no tracking, no ads.</p>
+
+        <h2>What stays on your device</h2>
+        <p>Profiles, settings, your library, what you watched and where you stopped, and the addons you added are stored only on your device. Uninstalling Drift deletes them.</p>
+
+        <h2>What Drift sends, and to whom</h2>
+        <p>To work, the app talks directly to these services. Each one sees your IP address and the request, under its own privacy policy:</p>
+        <ul>
+          <li><strong>Cinemeta</strong> (v3-cinemeta.strem.io) and <strong>Metahub</strong> (images.metahub.space): catalogs, titles and artwork.</li>
+          <li><strong>The addons you add yourself</strong>: they receive the id of the title you open (for example an IMDb id) to list sources and subtitles. Drift ships none.</li>
+          <li><strong>Torrent peers</strong>: when you play a torrent source, other peers in that swarm see your IP address.</li>
+          <li><strong>TheIntroDB</strong> (api.theintrodb.org): the id of the episode you play, to find intro and recap segments to skip.</li>
+          <li><strong>GitHub</strong>: update checks and downloads.</li>
+          <li><strong>Trakt</strong> (api.trakt.tv), only if you connect a Trakt account: what you play and your position (scrobbling), your watched history, your resume positions and your watchlist, in both directions. The sign-in token stays on your device. Disconnecting revokes it.</li>
+          <li><strong>Discord</strong> (desktop only, can be turned off in Settings): the title you are watching is shown as your Discord activity through the Discord app running on your computer.</li>
+        </ul>
+
+        <h2>On your local network</h2>
+        <p>Sending your addons to a TV (QR code) and “Continue on the TV” go straight from one device to the other on your local network. Nothing passes through the internet.</p>
+
+        <h2>Trakt</h2>
+        <p>Drift uses Trakt but is not endorsed or certified by Trakt.</p>
+
+        <h2>Contact</h2>
+        <p>Questions: <a href="https://github.com/wblix/drift-releases/issues">GitHub</a> or <a href="https://discord.gg/J9WbTMt2Mv">Discord</a>.</p>
+      </section>
+
+      <hr />
+
+      <section lang="fr" id="fr">
+        <h1>Confidentialité</h1>
+        <p class="date">Dernière mise à jour : 7 décembre 2026</p>
+        <p>Drift est une app gratuite, sans compte et sans serveur à elle. Son développeur ne collecte rien : pas de statistiques, pas de pistage, pas de publicité.</p>
+
+        <h2>Ce qui reste sur ton appareil</h2>
+        <p>Les profils, les réglages, ta bibliothèque, ce que tu as regardé et où tu t’es arrêté, ainsi que les addons ajoutés sont stockés uniquement sur ton appareil. Désinstaller Drift les supprime.</p>
+
+        <h2>Ce que Drift envoie, et à qui</h2>
+        <p>Pour fonctionner, l’app parle directement à ces services. Chacun voit ton adresse IP et la requête, selon sa propre politique de confidentialité :</p>
+        <ul>
+          <li><strong>Cinemeta</strong> (v3-cinemeta.strem.io) et <strong>Metahub</strong> (images.metahub.space) : catalogues, fiches et images.</li>
+          <li><strong>Les addons que tu ajoutes toi-même</strong> : ils reçoivent l’identifiant du titre ouvert (par exemple un id IMDb) pour lister les sources et les sous-titres. Drift n’en fournit aucun.</li>
+          <li><strong>Les pairs torrent</strong> : quand tu lis une source torrent, les autres pairs de l’essaim voient ton adresse IP.</li>
+          <li><strong>TheIntroDB</strong> (api.theintrodb.org) : l’identifiant de l’épisode lu, pour trouver l’intro et le récap à passer.</li>
+          <li><strong>GitHub</strong> : vérification et téléchargement des mises à jour.</li>
+          <li><strong>Trakt</strong> (api.trakt.tv), seulement si tu connectes un compte Trakt : ce que tu regardes et ta position (scrobbling), ton historique de vus, tes positions de reprise et ta liste, dans les deux sens. Le jeton de connexion reste sur ton appareil ; te déconnecter le révoque.</li>
+          <li><strong>Discord</strong> (ordinateur seulement, désactivable dans les Réglages) : le titre regardé s’affiche comme activité Discord, via l’app Discord ouverte sur ton ordinateur.</li>
+        </ul>
+
+        <h2>Sur ton réseau local</h2>
+        <p>L’envoi de tes addons vers une TV (QR code) et « Continuer sur la TV » passent directement d’un appareil à l’autre sur ton réseau local, sans passer par internet.</p>
+
+        <h2>Trakt</h2>
+        <p>Drift utilise Trakt mais n’est ni approuvé ni certifié par Trakt.</p>
+
+        <h2>Contact</h2>
+        <p>Questions : <a href="https://github.com/wblix/drift-releases/issues">GitHub</a> ou <a href="https://discord.gg/J9WbTMt2Mv">Discord</a>.</p>
+      </section>
+    </main>
+  </body>
+</html>
